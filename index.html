@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ngọc Thiện </title>
+  <link rel="stylesheet" href="./style/style.css" />
+</head>
+<body>
+  <div id="scene">
+    <div class="radial-glow"></div>
+    <div id="stars"></div>
+
+    <div class="greeting">
+      <div class="poem">
+        <h1 id="title">Chúc mừng ngày 20-10 🌸</h1>
+        <p id="typewriter" data-text="“Nhân ngày đặc biệt của những đóa hoa không tên – xin dành lời cảm ơn ngàn lời đến tất cả chị em, bạn bè, những người phụ nữ tuyệt vời 🌸
+Cảm ơn vì em đã là bản giao hưởng dịu dàng giữa đời thường, là ánh sáng lặng lẽ thắp lên những khoảnh khắc nhỏ nhưng đầy ấm áp.
+Hôm nay, hãy để bản thân được nâng niu, được yêu thương và được tỏa sáng như chính em vốn dĩ – vì em không chỉ là ‘người phụ nữ’, mà là hành trình, là câu chuyện, là sức mạnh.
+Chúc em mãi mãi tươi như hoa, mạnh như gió, rồi ngọt ngào như mật. Mỗi ngày đều là ngày của em. ❤️"></p>
+        <div class="controls">
+          <button id="btnPlay">⏯️ Play / Pause</button>
+          <button id="btnMute">🔈 Mute</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="flowers"></div>
+
+    <!-- Cây to hơn -->
+    <div class="tree-wrap big-tree">
+      <svg class="tree" viewBox="0 0 240 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g class="trunk">
+          <rect x="110" y="200" width="20" height="140" rx="8"></rect>
+        </g>
+        <g class="leaves" transform="translate(0,0)">
+          <ellipse cx="120" cy="120" rx="110" ry="84" class="leaf big"></ellipse>
+          <ellipse cx="80" cy="90" rx="62" ry="48" class="leaf"></ellipse>
+          <ellipse cx="160" cy="90" rx="62" ry="48" class="leaf"></ellipse>
+          <ellipse cx="120" cy="56" rx="36" ry="30" class="leaf small"></ellipse>
+          <!-- nhiều hoa trên cây -->
+          <circle cx="150" cy="110" r="5" class="flower-on-tree"></circle>
+          <circle cx="95" cy="130" r="5" class="flower-on-tree"></circle>
+          <circle cx="125" cy="80" r="4" class="flower-on-tree"></circle>
+          <circle cx="140" cy="140" r="4" class="flower-on-tree"></circle>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Burrow / hang thỏ (nằm gần gốc cây) -->
+    <div class="burrow" aria-hidden="true">
+      <!-- simple hole SVG -->
+      <svg viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="60" cy="28" rx="58" ry="18" fill="#3b2b2b" opacity="0.95"></ellipse>
+        <ellipse cx="60" cy="24" rx="36" ry="12" fill="#1f1214" opacity="1"></ellipse>
+      </svg>
+    </div>
+
+    <!-- Rabbit (thỏ chạy) -->
+    <div id="rabbit" aria-hidden="true">
+      <!-- rabbit SVG with carrot -->
+      <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+        <!-- body -->
+        <g class="rabbit-body" transform="translate(24,40)">
+          <ellipse cx="48" cy="24" rx="36" ry="22" fill="#fff9f9" stroke="#eedede" stroke-width="1"/>
+          <!-- ear left -->
+          <ellipse class="ear ear-left" cx="28" cy="-10" rx="8" ry="22" fill="#fff9f9" stroke="#eedede" stroke-width="1"/>
+          <!-- ear right -->
+          <ellipse class="ear ear-right" cx="60" cy="-12" rx="8" ry="24" fill="#fff0f8" stroke="#eedede" stroke-width="1"/>
+          <!-- eye -->
+          <circle cx="66" cy="20" r="3" fill="#2b1b1b"/>
+          <!-- tail -->
+          <circle cx="22" cy="26" r="8" fill="#fff7f7" stroke="#e8d5d7" stroke-width="0.8"/>
+        </g>
+        <!-- legs (animated by CSS) -->
+        <g class="rabbit-legs" transform="translate(44,64)">
+          <rect class="leg leg1" x="-6" y="0" width="8" height="12" rx="4" fill="#e9dfe0"/>
+          <rect class="leg leg2" x="8" y="0" width="8" height="12" rx="4" fill="#e9dfe0"/>
+          <rect class="leg leg3" x="26" y="0" width="8" height="12" rx="4" fill="#e9dfe0"/>
+        </g>
+
+        <!-- carrot held by rabbit -->
+        <g class="carrot" transform="translate(112,48) rotate(-18)">
+          <path d="M6 2 L18 22 L -6 20 Z" fill="#ff8d3c" />
+          <path d="M6 0 L10 -8 L2 -8 Z" fill="#6fbf3a"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="ground"></div>
+
+    <canvas id="petalCanvas"></canvas>
+
+    <div id="lanterns"></div>
+
+    <div class="credit">Made by Ngọc Thiện</div>
+  </div>
+
+  <audio id="bgAudio" loop>
+    <source src="./style/nhac.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="./style/script.js"></script>
+</body>
+</html>
